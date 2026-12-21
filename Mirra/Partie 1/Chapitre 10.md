@@ -19,4 +19,4 @@ Après une représentation au théâtre, Wilfried rentre avec Harold. Max lui ap
 - [[Le livre alchimique]]
 
 ## Navigation
-← [[Chapitre 9]] · [[Partie 1]] · [[Chapitre 11]] →
+← [[Partie 1/Chapitre 9]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 11]] →
