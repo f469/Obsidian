@@ -2,13 +2,19 @@
 type: chapter
 part: 1
 chapter: 9
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 9
 
 ## Résumé
-Une analyse antérieure relève une scène de tournage dans ce chapitre, appréciée pour sa brutalité sèche et sa rupture de ton. Personnages, circonstances et conséquences à préciser depuis le manuscrit.
+Dans la chambre souterraine, Alphonzo est interrogé par trois hommes qui recherchent un objet laissé sur la stèle. Une dispute éclate entre eux : l’un abat le plus âgé, puis Bald tire sur la jambe d’Alphonzo et l’abandonne enfermé avec le cadavre.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Alphonzo]]
+- [[Mirra]]
+- [[Vieille ville et ruines]]
+- [[Le complexe souterrain]]
+
+## Navigation
+← [[Chapitre 8]] · [[Partie 1]] · [[Chapitre 10]] →
