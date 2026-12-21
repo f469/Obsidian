@@ -19,4 +19,4 @@ Wilfried rend visite à son père dans les bureaux de l’entreprise familiale. 
 - [[Nouvelle-Wellonie]]
 
 ## Navigation
-← [[Chapitre 3]] · [[Partie 1]] · [[Chapitre 5]] →
+← [[Partie 1/Chapitre 3]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 5]] →
