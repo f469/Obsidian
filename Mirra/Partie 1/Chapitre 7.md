@@ -19,4 +19,4 @@ Au Grand Théâtre, Wilfried retrouve Harold, le colonel Wimmer et Mlle de Muns.
 - [[Le livre alchimique]]
 
 ## Navigation
-← [[Chapitre 6]] · [[Partie 1]] · [[Chapitre 8]] →
+← [[Partie 1/Chapitre 6]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 8]] →
