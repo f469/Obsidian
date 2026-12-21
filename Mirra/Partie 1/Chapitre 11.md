@@ -17,4 +17,4 @@ Nathalia quitte Munberger de nuit pour rejoindre les ruines et retrouver Alphonz
 - [[Vieille ville et ruines]]
 
 ## Navigation
-← [[Chapitre 10]] · [[Partie 1]] · [[Chapitre 12]] →
+← [[Partie 1/Chapitre 10]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 12]] →
