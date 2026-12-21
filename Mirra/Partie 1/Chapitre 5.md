@@ -16,4 +16,4 @@ Alphonzo explore le passage souterrain et découvre une immense salle éclairée
 - [[Le complexe souterrain]]
 
 ## Navigation
-← [[Chapitre 4]] · [[Partie 1]] · [[Chapitre 6]] →
+← [[Partie 1/Chapitre 4]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 6]] →
