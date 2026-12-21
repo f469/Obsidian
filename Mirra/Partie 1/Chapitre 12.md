@@ -17,4 +17,4 @@ Un assassin tente de pénétrer dans la maison Herman. Rick l’intercepte et le
 - [[Maison Herman]]
 
 ## Navigation
-← [[Chapitre 11]] · [[Partie 1]] · [[Chapitre 13]] →
+← [[Partie 1/Chapitre 11]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 13]] →
