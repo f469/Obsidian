@@ -18,4 +18,4 @@ Après une nuit d’attente, Nathalia se rend à la boutique d’antiquités Le 
 - [[Munberger]]
 
 ## Navigation
-← [[Chapitre 2]] · [[Partie 1]] · [[Chapitre 4]] →
+← [[Partie 1/Chapitre 2]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 4]] →
