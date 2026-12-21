@@ -19,4 +19,4 @@ Nathalia entre dans la chambre de Mirra à la Confrérie de la Mémoire, mais ce
 - [[Vieille ville et ruines]]
 
 ## Navigation
-← [[Chapitre 7]] · [[Partie 1]] · [[Chapitre 9]] →
+← [[Partie 1/Chapitre 7]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 9]] →
