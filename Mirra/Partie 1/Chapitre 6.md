@@ -2,13 +2,20 @@
 type: chapter
 part: 1
 chapter: 6
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 6
 
 ## Résumé
-Résumé, personnages et lieux à relever dans le manuscrit de référence.
+Inquiète de l’absence d’Alphonzo, Nathalia se rend à la Confrérie de la Mémoire pour chercher Mirra. Elle rencontre Rick, mendiant accordéoniste qui connaît les lieux, et Ronnie, novice chargé de l’accueil. Pour obtenir l’accès aux dortoirs, elle invente une histoire de dettes compromettantes concernant Mirra et convainc Ronnie de lui indiquer sa chambre.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Nathalia]]
+- [[Rick]]
+- [[Ronnie]]
+- [[Mirra]]
+- [[Confrérie de la Mémoire]]
+
+## Navigation
+← [[Chapitre 5]] · [[Partie 1]] · [[Chapitre 7]] →
