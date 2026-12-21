@@ -2,13 +2,18 @@
 type: chapter
 part: 1
 chapter: 5
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 5
 
 ## Résumé
-Résumé, personnages et lieux à relever dans le manuscrit de référence.
+Alphonzo explore le passage souterrain et découvre une immense salle éclairée par des bulbes de verre, puis un labyrinthe aux matériaux étrangement lisses. Il atteint une petite chambre ancienne contenant une stèle. Alors qu’il croit approcher la personne suivie, il se retrouve face à trois hommes armés.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Alphonzo]]
+- [[Vieille ville et ruines]]
+- [[Le complexe souterrain]]
+
+## Navigation
+← [[Chapitre 4]] · [[Partie 1]] · [[Chapitre 6]] →
