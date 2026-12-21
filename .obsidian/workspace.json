@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "bd8e6c9fbfc3f344",
+    "type": "split",
+    "children": [
+      {
+        "id": "4fc8deb023860bf6",
+        "type": "split",
+        "children": [
+          {
+            "id": "0fd1423966ec5d9a",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "3d91accb091f32fa",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Mirra/Description.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Description"
+                },
+                "group": "6da93a70691eb01a"
+              }
+            ]
+          },
+          {
+            "id": "9fbe796c2567d909",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "ccc9cfb775960099",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "Mirra/Description.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Liens sortants de Description"
+                },
+                "group": "6da93a70691eb01a"
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c3bdd0c43977d99",
+    "type": "split",
+    "children": [
+      {
+        "id": "f4e5d539d27df39f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f4ff04e044f6efa7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "28b15238c549c0cb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "97227e3bf55abbb4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ac70ed0aea08f6d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f8334d6ed8e90e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07c933275af06865",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Mirra/Description.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "6b5c53af114e1189",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Mirra/Description.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "607ad8344fbcf30e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "ff4b1e095db0a51d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "eef14bba72684715",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Mirra/Description.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "3d91accb091f32fa",
+  "lastOpenFiles": [
+    "Mirra/Genre.md",
+    "Mirra/Monde/Munberger.md",
+    "Mirra/Monde/Maison Herman.md",
+    "Mirra/Monde/Monde.md",
+    "Mirra/Monde/Personnages.md",
+    "Mirra/Monde",
+    "Mirra/Mirra.md",
+    "Mirra/Partie 1/Partie 1.md",
+    "Mirra/Partie 1/Chapitre 13.md",
+    "Mirra/Partie 1/Chapitre 12.md",
+    "Mirra/Partie 1/Chapitre 11.md",
+    "Mirra/Partie 1/Chapitre 10.md",
+    "Mirra/Partie 1/Chapitre 9.md",
+    "Mirra/Partie 1/Chapitre 8.md",
+    "Mirra/Partie 1/Chapitre 7.md",
+    "Mirra/Partie 1/Chapitre 6.md",
+    "Mirra/Partie 1/Chapitre 5.md",
+    "Mirra/Partie 1/Chapitre 4.md",
+    "Mirra/Partie 2/Partie 2.md",
+    "Mirra/Partie 3/Partie 3.md",
+    "Mirra/Partie 1/Chapitre 3.md",
+    "Mirra/Partie 1/Chapitre 2.md",
+    "Mirra/Partie 1/Chapitre 1.md",
+    "Sans titre.md",
+    "Mirra/Partie 1/Chapitre 1 2.md",
+    "Mirra/Description.md",
+    "Mirra/Partie 3",
+    "Mirra/Partie 2",
+    "Mirra/Partie 1",
+    "Mirra/Partie 3.md",
+    "php-framework",
+    "emul17012024",
+    "La clé du village",
+    "Mirra"
+  ]
+}
