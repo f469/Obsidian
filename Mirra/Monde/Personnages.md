@@ -1,3 +1,2 @@
-Alphonzo
-Nathalia
-Wilfried
+# Personnages
+Voir l'index central : [[Personnages]].
