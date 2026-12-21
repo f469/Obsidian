@@ -16,4 +16,4 @@ Alphonzo reprend connaissance dans la chambre souterraine, gravement blessé et 
 - [[Le complexe souterrain]]
 
 ## Navigation
-← [[Chapitre 12]] · [[Partie 1]] · [[Partie 2]] →
+← [[Partie 1/Chapitre 12]] · [[Partie 1/Partie 1]] · [[Partie 2/Chapitre 1]] →
