@@ -17,4 +17,4 @@ Dans la chambre souterraine, Alphonzo est interrogé par trois hommes qui recher
 - [[Le complexe souterrain]]
 
 ## Navigation
-← [[Chapitre 8]] · [[Partie 1]] · [[Chapitre 10]] →
+← [[Partie 1/Chapitre 8]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 10]] →
