@@ -2,13 +2,21 @@
 type: chapter
 part: 1
 chapter: 8
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 8
 
 ## Résumé
-Une analyse antérieure relève qu'au chapitre 8, des novices disent que Mirra est absente « ce soir », alors qu'elle serait partie la veille et aurait déposé sa lettre chez Wilfried le soir même. Il peut s'agir d'une information périmée rapportée par le cousin ; vérifier le contexte et la chronologie.
+Nathalia entre dans la chambre de Mirra à la Confrérie de la Mémoire, mais celle-ci est absente. Cachée dans une armoire, elle entend des novices révéler que Mirra est partie dans les ruines de la vieille ville. Découverte, Nathalia improvise une identité de domestique pour s’en sortir, puis décide de partir à la recherche d’Alphonzo.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Nathalia]]
+- [[Mirra]]
+- [[Ronnie]]
+- [[Rick]]
+- [[Confrérie de la Mémoire]]
+- [[Vieille ville et ruines]]
+
+## Navigation
+← [[Chapitre 7]] · [[Partie 1]] · [[Chapitre 9]] →
