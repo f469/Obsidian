@@ -18,4 +18,4 @@ Inquiète de l’absence d’Alphonzo, Nathalia se rend à la Confrérie de la M
 - [[Confrérie de la Mémoire]]
 
 ## Navigation
-← [[Chapitre 5]] · [[Partie 1]] · [[Chapitre 7]] →
+← [[Partie 1/Chapitre 5]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 7]] →
