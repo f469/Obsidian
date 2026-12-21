@@ -18,4 +18,4 @@ Rick revient dans son refuge de la Vieille Dame, une ancienne tour de Munberger 
 - [[Maison Herman]]
 
 ## Navigation
-← [[Partie 1/Partie 1]] · [[Partie 2/Partie 2]] · [[Partie 2/Chapitre 2]] →
+← [[Partie 1/Chapitre 13]] · [[Partie 2/Partie 2]] · [[Partie 2/Chapitre 2]] →
