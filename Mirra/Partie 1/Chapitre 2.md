@@ -17,4 +17,4 @@ sources: [P1.odt]
 - [[Nouvelle-Wellonie]]
 
 ## Navigation
-← [[Chapitre 1]] · [[Partie 1]] · [[Chapitre 3]] →
+← [[Partie 1/Chapitre 1]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 3]] →
