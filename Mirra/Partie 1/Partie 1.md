@@ -1,2 +1,2 @@
-[[Partie 2]]]
+[[Partie 2]]
 [[Chapitre 1]]
