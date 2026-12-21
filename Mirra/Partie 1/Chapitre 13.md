@@ -2,13 +2,18 @@
 type: chapter
 part: 1
 chapter: 13
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 13
 
 ## Résumé
-Une analyse antérieure relève une évasion dans ce chapitre, ainsi que sa violence sèche. Le chapitre clôt un segment important du fil du mystère (le livre, le souterrain, Mirra). Résumé détaillé et conséquences à vérifier dans le manuscrit.
+Alphonzo reprend connaissance dans la chambre souterraine, gravement blessé et enfermé avec un mort. Il parvient à récupérer le pistolet du cadavre et à détruire la serrure de la porte. Il traverse péniblement le labyrinthe et les souterrains, puis atteint l’air libre au lever du jour, épuisé et proche de perdre connaissance.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Alphonzo]]
+- [[Vieille ville et ruines]]
+- [[Le complexe souterrain]]
+
+## Navigation
+← [[Partie 1/Chapitre 12]] · [[Partie 1/Partie 1]] · [[Partie 2/Chapitre 1]] →

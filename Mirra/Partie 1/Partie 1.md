@@ -1,25 +1,31 @@
 ---
 type: part
 part: 1
-status: manuscrit fourni, fiches à vérifier
+status: résumé chapitre par chapitre
+sources: [P1.odt]
 ---
 # Partie 1
+
 ## Chapitres
-- [[Chapitre 1]]
-- [[Chapitre 2]]
-- [[Chapitre 3]]
-- [[Chapitre 4]]
-- [[Chapitre 5]]
-- [[Chapitre 6]]
-- [[Chapitre 7]]
-- [[Chapitre 8]]
-- [[Chapitre 9]]
-- [[Chapitre 10]]
-- [[Chapitre 11]]
-- [[Chapitre 12]]
-- [[Chapitre 13]]
-## Repères connus
-- Le fil d'[[Alphonzo]] et des ruines est amorcé dans cette partie.
-- Le chapitre 9 comporte la scène du tournage, relevée dans une analyse antérieure.
-- Le chapitre 13 comprend une évasion.
-Les résumés chapitre par chapitre restent à renseigner après vérification ligne à ligne de la version de référence du manuscrit.
+- [[Partie 1/Chapitre 1]]
+- [[Partie 1/Chapitre 2]]
+- [[Partie 1/Chapitre 3]]
+- [[Partie 1/Chapitre 4]]
+- [[Partie 1/Chapitre 5]]
+- [[Partie 1/Chapitre 6]]
+- [[Partie 1/Chapitre 7]]
+- [[Partie 1/Chapitre 8]]
+- [[Partie 1/Chapitre 9]]
+- [[Partie 1/Chapitre 10]]
+- [[Partie 1/Chapitre 11]]
+- [[Partie 1/Chapitre 12]]
+- [[Partie 1/Chapitre 13]]
+
+## Fils narratifs
+- [[Alphonzo]] suit une silhouette jusque dans les ruines de la vieille ville et découvre un complexe souterrain.
+- [[Nathalia]] cherche Alphonzo, puis part à sa recherche dans les ruines.
+- [[Wilfried Herman]] découvre les tensions économiques qui menacent la maison Herman et participe à la recherche du livre avec [[Mlle de Muns]].
+- [[Rick]] intervient dans les événements qui menacent la famille Herman.
+
+## Passage vers la partie suivante
+La partie s'achève sur la fuite d'Alphonzo hors du complexe souterrain, grièvement blessé. La partie 2 reprend notamment le fil de Rick et les conséquences de cette expédition.

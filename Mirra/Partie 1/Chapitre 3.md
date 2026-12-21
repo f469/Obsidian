@@ -2,13 +2,20 @@
 type: chapter
 part: 1
 chapter: 3
-status: à vérifier
-sources: [manuscrit, analyse antérieure]
+status: résumé établi à partir du manuscrit
+sources: [P1.odt]
 ---
 # Partie 1 — Chapitre 3
 
 ## Résumé
-Résumé, personnages et lieux à relever dans le manuscrit de référence.
+Après une nuit d’attente, Nathalia se rend à la boutique d’antiquités Le Temps en Suspens pour demander à Rodolphe où se trouve Alphonzo. L’antiquaire ne sait rien et se moque d’elle. Le chapitre présente leur vie modeste dans le faubourg et le lien ancien qui unit Nathalia et Alphonzo, tous deux issus du même orphelinat.
 
-## Liens
-À compléter après vérification des scènes : personnages, lieux, institutions, objets et événements.
+## Personnages et éléments liés
+- [[Nathalia]]
+- [[Alphonzo]]
+- [[Rodolphe]]
+- [[Le Temps en Suspens]]
+- [[Munberger]]
+
+## Navigation
+← [[Partie 1/Chapitre 2]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 4]] →
