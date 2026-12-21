@@ -16,4 +16,4 @@ Au cœur des ruines côtières, Alphonzo observe une silhouette munie d’une la
 - [[Le complexe souterrain]]
 
 ## Navigation
-← [[Partie 1]] · [[Partie 1]] · [[Chapitre 2]] →
+← [[Partie 1/Partie 1]] · [[Partie 1/Partie 1]] · [[Partie 1/Chapitre 2]] →
