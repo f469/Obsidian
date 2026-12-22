@@ -11,11 +11,11 @@ inventory_status: partial
 L'aperçu du profil SensCritique annonce 50 albums et cite explicitement les cinq premiers exemples suivants. L'accès direct aux pages de la liste et à sa seconde page n'a pas permis de récupérer l'ensemble des titres. Les entrées ci-dessous sont donc un relevé partiel.
 
 ## Titres explicitement repérés dans l'aperçu
-- [[Blues & Roots]] — [[Charles Mingus]].
-- [[My Favorite Things]] — [[John Coltrane]].
-- [[Money Jungle]] — [[Duke Ellington]], [[Charles Mingus]] et [[Max Roach]].
-- [[A Love Supreme]] — [[John Coltrane]].
-- [[In the Court of the Crimson King]] — [[King Crimson]].
+- [[Blues & Roots]] — [[Charles Mingus]] (fiche documentée).
+- [[My Favorite Things]] — [[John Coltrane]] (fiche documentée).
+- [[Money Jungle]] — [[Duke Ellington]], [[Charles Mingus]] et [[Max Roach]] (fiche documentée).
+- [[A Love Supreme]] — [[John Coltrane]] (fiche documentée).
+- [[In the Court of the Crimson King]] — [[King Crimson]] (fiche documentée).
 
 ## Ajout explicitement signalé dans nos échanges
 - [[Enter the Wu-Tang (36 Chambers)]] — [[Wu-Tang Clan]] (ajouté à la liste lors d'une conversation ultérieure).
