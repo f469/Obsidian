@@ -2,20 +2,33 @@
 type: chapter
 part: 2
 chapter: 11
-status: résumé établi à partir du manuscrit
-sources: [P2(2).odt]
+status: résumé vérifié sur le manuscrit
+sources: [P2(1).odt, manuscrit de la partie 2]
 ---
 # Partie 2 — Chapitre 11
 
 ## Résumé
-Nathalia accepte de sortir avec Kirsten au Carré des artistes. Elle se détend au contact des jeunes ouvriers et étudiants, puis les deux femmes poursuivent la soirée jusqu’au domaine de Mlle de Muns, où le personnel profite des restes de la réception. Lorsqu’une domestique signale un intrus dans les appartements, Kirsten intervient. Nathalia la suit et découvre un homme masqué qui tente de tuer Wilfried. Elle sauve Kirsten en assommant l’agresseur avec un vase ; Kirsten l’achève. Wilfried est découvert nu dans la chambre, vivant grâce à leur intervention.
+Wilfried se rend à une réception chez Mlle de Muns. La soirée mondaine se prolonge jusqu’à ce que les invités restants soient identifiés comme les initiés attendus par leur hôtesse. Ils passent dans une partie ancienne du manoir, se dévêtent derrière des paravents puis revêtent une tunique blanche à col pourpre. À l’écart, Mlle de Muns reproche à Wilfried de douter de Mirra et interprète les menaces contre lui comme une manœuvre des Néo-Welloniens. Elle affirme que le dernier livre alchimique permettra de produire des métaux précieux en brûlant des copeaux de bois, au-delà de ce que la science moderne peut accomplir. Elle annonce enfin à Wilfried qu’il devra se faire pardonner son manque de foi.
+
+## Fonction narrative
+- Le chapitre révèle un rituel d’initiés et donne une forme concrète à l’organisation qui entoure Mlle de Muns.
+- Le contraste entre réception aristocratique et cérémonie secrète montre la double façade de son milieu.
+- Wilfried commence à se détacher de la croyance de Mlle de Muns : il ne nie pas nécessairement l’existence de l’alchimie, mais doute de ses explications et de la loyauté de Mirra.
+- La promesse de transmutation des métaux est rapportée comme une croyance de Mlle de Muns, pas comme un fait établi dans l’univers.
 
 ## Personnages et éléments liés
-- [[Nathalia]]
-- [[Kirsten]]
 - [[Wilfried Herman]]
 - [[Mlle de Muns]]
+- [[Alchimie et anciennes sociétés]]
+- [[Le livre alchimique]]
+- [[Confréries]]
+- [[Nouvelle-Wellonie]]
 - [[Maison Herman]]
+
+## Continuité et questions
+- Le nom, la hiérarchie et le fonctionnement exacts de l’organisation des initiés restent à distinguer de ceux des confréries historiques évoquées ailleurs.
+- La tunique blanche à col pourpre est un signe matériel du rituel ; ne pas lui attribuer une signification symbolique définitive sans autre passage du manuscrit.
+- La conviction de Mlle de Muns sur les métaux précieux peut être lue comme une croyance, une manipulation ou une connaissance partielle : le texte ne tranche pas ici.
 
 ## Navigation
 ← [[Partie 2/Chapitre 10]] · [[Partie 2/Partie 2]] · [[Partie 2/Chapitre 12]] →
