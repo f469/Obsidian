@@ -24,6 +24,8 @@ Index des personnages attestés ou mentionnés dans les matériaux disponibles. 
 - [[Colonel Wimmer]]
 - [[Abel]]
 - [[Inspecteur général Vermers]]
+- [[Amer]] — paysan qui accueille Alphonzo après sa blessure.
+- [[Bald]] — l’un des hommes qui attaquent Alphonzo dans les souterrains.
 
 ## Relations et fils narratifs
 - Alphonzo ↔ Rick : circulation d'informations, coopération et dépendance.
@@ -32,5 +34,6 @@ Index des personnages attestés ou mentionnés dans les matériaux disponibles. 
 - Wilfried ↔ Kirsten : protection et fidélité dans une période de menace.
 - Wilfried ↔ Max : maison, gestion et continuité des affaires.
 - Rick ↔ Olaf : ancien réseau, transaction et menace autour du livre.
+- Alphonzo ↔ Amer : accueil et soins après la blessure.
 
 Ces relations sont des repères de navigation, pas une analyse exhaustive. Leur évolution doit être vérifiée dans les chapitres.
