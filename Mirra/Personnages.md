@@ -22,6 +22,8 @@ Index des personnages attestés ou mentionnés dans les matériaux disponibles. 
 - [[Personnages/Olaf]]
 - [[Personnages/Ronnie]]
 - [[Personnages/Colonel Wimmer]]
+- [[Personnages/Abel]]
+- [[Personnages/Inspecteur général Vermers]]
 
 ## Relations et fils narratifs
 - Alphonzo ↔ Rick : circulation d'informations, coopération et dépendance.
