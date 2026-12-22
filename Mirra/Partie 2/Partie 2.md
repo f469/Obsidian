@@ -2,7 +2,7 @@
 type: part
 part: 2
 status: résumé chapitre par chapitre
-sources: [P2(1).odt]
+sources: [P2(2).odt]
 ---
 # Partie 2
 
