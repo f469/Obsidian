@@ -11,24 +11,24 @@ Cette note sert de carrefour entre la géographie, les lieux habités et les str
 - [[Wellonie]]
 - [[Nouvelle-Wellonie]]
 - [[Calice]]
-- [[Lieux/Munberger]]
+- [[Munberger]]
 
 ## Lieux
-- [[Lieux/Maison Herman]]
-- [[Lieux/Vieille ville et ruines]]
-- [[Lieux/Le Temps en Suspens]]
-- [[Lieux/Logement de Nathalia]]
+- [[Maison Herman]]
+- [[Vieille ville et ruines]]
+- [[Le Temps en Suspens]]
+- [[Logement de Nathalia]]
 
 ## Institutions et savoirs
-- [[Institutions/Confréries]]
-- [[Institutions/Alchimie et anciennes sociétés]]
-- [[Institutions/Le livre alchimique]]
-- [[Institutions/Le complexe souterrain]]
+- [[Confréries]]
+- [[Alchimie et anciennes sociétés]]
+- [[Le livre alchimique]]
+- [[Le complexe souterrain]]
 
 ## Cadre général
-- [[Univers/Univers]]
-- [[Univers/Description]]
-- [[Univers/Genre]]
+- [[Univers]]
+- [[Description]]
+- [[Genre]]
 - [[Chronologie et continuité]]
 
 ## Relations à clarifier
