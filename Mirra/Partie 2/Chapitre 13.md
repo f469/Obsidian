@@ -3,7 +3,7 @@ type: chapter
 part: 2
 chapter: 13
 status: résumé vérifié sur le manuscrit
-sources: [P2(1).odt, manuscrit de la partie 2]
+sources: [P2(2).odt]
 ---
 # Partie 2 — Chapitre 13
 
