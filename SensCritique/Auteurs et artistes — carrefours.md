@@ -22,6 +22,7 @@ Quelques nœuds qui permettent de passer d'une œuvre à une autre et d'un domai
 - [[Mary Shelley]] : création, technique et responsabilité.
 - [[Franz Kafka]] : institutions opaques, aliénation et étrangeté.
 - [[Charles Baudelaire]] : modernité urbaine, spleen et esthétique.
+- [[Liu Cixin]] : hard science-fiction, macrostructures, temps profond et rapports entre science, civilisation et pouvoir.
 
 ## Musique
 - [[Charles Mingus]] et [[John Coltrane]] : jazz moderne, intensité, architecture collective et spiritualité.
@@ -32,5 +33,6 @@ Quelques nœuds qui permettent de passer d'une œuvre à une autre et d'un domai
 - Vian relie littérature, jazz et expérimentation.
 - Lordon relie Marx et Spinoza.
 - Lovecraft et Shelley relient imaginaire, science et inquiétude moderne.
+- Liu Cixin ouvre un passage entre littérature, physique, technique, histoire et philosophie politique : l'échelle cosmique de ses récits permet d'interroger les choix collectifs, les institutions et la survie des civilisations.
 - Boulez relie pensée théorique et organisation sonore.
 - Les concepts de pouvoir et d'aliénation peuvent se lire à la fois dans les essais et dans [[Projet Mirra]].
