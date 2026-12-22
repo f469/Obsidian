@@ -45,6 +45,7 @@ Ce répertoire n'est pas un palmarès. Il rassemble des personnes et groupes don
 - Tolkien permet d'aborder la cohérence d'un monde comme interaction entre langues, histoire, récits et géographie.
 - Matheson et Clarke font varier le rapport entre hypothèse scientifique et étrangeté : le premier part souvent d'une anomalie intime, le second déploie des échelles cosmiques et civilisationnelles.
 - Kane ouvre une réflexion sur la transmission des savoirs et les transformations culturelles sous la domination coloniale.
+- Matheson, Clarke et Yates permettent de comparer trois usages de la fiction spéculative ou réaliste pour mettre en crise les évidences sociales : le monstre, la civilisation close et la solitude ordinaire.
 - Lordon relie Marx et Spinoza, mais leurs cadres théoriques ne se confondent pas.
 - Lovecraft et Shelley relient imaginaire, science et inquiétude moderne, selon des conceptions de l'humain très différentes.
 - Liu Cixin ouvre un passage entre littérature, physique, technique, histoire et philosophie politique.
