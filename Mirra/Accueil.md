@@ -27,5 +27,5 @@ Les éléments sont distingués selon leur provenance :
 Les notes décrivent l'état connu du projet, pas un plan définitif. Les intentions et pistes ne sont pas traitées comme des faits acquis.
 
 ## Place dans l'ensemble des projets
-- [[../Projets/Projet Mirra]] — fiche de projet générale.
-- [[../Projets/Carte des concepts transversaux]] — liens avec les autres explorations techniques et intellectuelles.
+- [[Projets/Projet Mirra]] — fiche de projet générale.
+- [[Projets/Carte des concepts transversaux]] — liens avec les autres explorations techniques et intellectuelles.
