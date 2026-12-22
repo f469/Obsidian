@@ -4,11 +4,12 @@ domain: programmation, mathématiques appliquées et modélisation
 ---
 # Concepts techniques — index
 
-Ces notes ne décrivent pas un seul projet : elles isolent des notions qui réapparaissent dans plusieurs terrains de programmation. Elles servent à comparer les implémentations, comprendre les choix d'architecture et faire des ponts avec les mathématiques et la modélisation.
+Ces notes isolent des notions qui réapparaissent dans plusieurs terrains de programmation. Elles servent à comparer les implémentations, comprendre les choix d'architecture et créer des ponts avec les mathématiques et la modélisation.
 
 ## Architecture et organisation
 - [[Architecture logicielle]]
 - [[Machines à états]]
+- [[Tests automatisés]]
 
 ## Représentation et exécution
 - [[Machines virtuelles et interprétation]]
@@ -27,12 +28,16 @@ Ces notes ne décrivent pas un seul projet : elles isolent des notions qui réap
 - [[HTTP et cycle requête-réponse]]
 - [[Routage]]
 - [[Autoloading et PSR-4]]
-- [[Tests automatisés]]
 
-## Projets reliés
-- [[La Clé du Village]]
-- [[Émulateur CHIP-8]]
-- [[Framework PHP]]
+## Carte de circulation
+- [[La Clé du Village]] met en jeu l'espace, les collisions, les vecteurs et les états.
+- [[Émulateur CHIP-8]] mobilise la mémoire, l'adressage, les opcodes et l'interprétation.
+- [[Framework PHP]] mobilise l'architecture, le routage, HTTP, l'autoloading et les tests.
 
 ## Question commune
 Comment transformer un problème en représentation manipulable ? Chaque projet choisit des états, des frontières, des règles et des abstractions. Comparer ces choix permet de voir ce que chaque modèle rend possible — et ce qu'il laisse de côté.
+
+## Passerelles
+- [[Projets/Projets et explorations]]
+- [[Projets/Concepts/Carte des concepts transversaux]]
+- [[Cartographie/Questions ouvertes]]
