@@ -8,22 +8,23 @@ status: vivant
 Roman de gaslamp fantasy situé dans un monde industrialisé où subsistent les traces incertaines d'un passé magique. Cette base rassemble les chapitres, personnages, lieux, institutions, éléments d'univers et questions de continuité.
 
 ## Navigation principale
-- [[Partie 1/Partie 1]] — manuscrit et fiches de chapitres.
-- [[Partie 2/Partie 2]] — manuscrit et fiches de chapitres.
-- [[Partie 3/Partie 3]] — brouillon en cours ; synopsis distingués des scènes rédigées.
-- [[Personnages]] — index des personnages.
-- [[Lieux]] — index des lieux.
-- [[Institutions et mystères]] — savoirs, groupes et objets.
-- [[Univers/Univers]] — description, genre et monde.
-- [[Chronologie et continuité]] — repères temporels et vérifications.
-- [[Sources et statut des informations]] — provenance et degré de certitude.
+- [[Mirra/Partie 1/Partie 1]] — manuscrit et fiches de chapitres.
+- [[Mirra/Partie 2/Partie 2]] — manuscrit et fiches de chapitres.
+- [[Mirra/Partie 3/Partie 3]] — brouillon en cours ; synopsis distingués des scènes rédigées.
+- [[Mirra/Personnages/Personnages]] — index des personnages.
+- [[Mirra/Lieux/Lieux]] — index des lieux.
+- [[Mirra/Institutions/Institutions et mystères]] — savoirs, groupes et objets.
+- [[Mirra/Univers/Univers]] — description, genre et monde.
+- [[Mirra/Univers/Chronologie et continuité]] — repères temporels et vérifications.
+- [[Mirra/Documentation/Sources et statut des informations]] — provenance et degré de certitude.
 
 ## Organisation du dossier
-- `Partie 1/`, `Partie 2/`, `Partie 3/` : une fiche par chapitre et un index par partie.
-- `Personnages/` : fiches individuelles.
-- `Lieux/` : fiches des espaces géographiques et bâtiments.
-- `Institutions/` : institutions, savoirs, objets et mystères.
-- `Univers/` : cadre général, genre, description et géographie du monde.
+- Partie 1, Partie 2 et Partie 3 : une fiche par chapitre et un index par partie.
+- Personnages : fiches individuelles et index.
+- Lieux : fiches des espaces géographiques et bâtiments.
+- Institutions : institutions, savoirs, objets et index.
+- Univers : cadre général, genre, description, géographie et chronologie.
+- Documentation : provenance et statut des informations.
 
 ## Place dans la carte générale
 - [[Projets/Projet Mirra]] — fiche de projet et lien vers le dépôt source.
