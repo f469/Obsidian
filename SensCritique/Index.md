@@ -22,7 +22,7 @@ Les listes sont des traces de parcours culturels, pas une mesure de valeur ni un
 ## Passages vers les pratiques
 - Littérature, fantastique et construction du monde : [[Projet Mirra]].
 - Systèmes, technique et abstraction : [[La Clé du Village]], [[Émulateur CHIP-8]], [[Framework PHP]].
-- Forme, rythme et atmosphère : [[Projets/Carte des concepts transversaux]].
+- Forme, rythme et atmosphère : [[Projets/Concepts/Carte des concepts transversaux]].
 
 ## Statut des informations
 - **Entrée de liste** : titre effectivement transmis ou retrouvé dans une liste.
