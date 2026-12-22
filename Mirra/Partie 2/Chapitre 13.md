@@ -8,7 +8,7 @@ sources: [P2(1).odt, manuscrit de la partie 2]
 # Partie 2 — Chapitre 13
 
 ## Résumé
-Kirsten entraîne Nathalia au Carré des artistes, où celle-ci découvre un milieu de jeunes ouvriers et d’étudiants et finit par se détendre malgré son malaise initial. Après le bar, elles poursuivent la soirée jusqu’au domaine de Mlle de Muns. Kirsten connaît les accès réservés au personnel et les fait entrer dans les cuisines, où les domestiques et les mercenaires profitent des restes de la réception. La fête est interrompue par l’annonce d’un intrus dans les appartements. Kirsten intervient ; Nathalia la suit et découvre un homme masqué qui tente de tuer Wilfried. Lorsque l’agresseur prend le dessus sur Kirsten, Nathalia le frappe avec un vase. Kirsten l’achève avec sa dague. Wilfried est vivant, mais se retrouve exposé devant Nathalia dans une situation particulièrement embarrassante.
+Kirsten entraîne Nathalia au [[Carré des artistes]], où celle-ci découvre un milieu de jeunes ouvriers et d’étudiants et finit par se détendre malgré son malaise initial. Après le bar, elles poursuivent la soirée jusqu’au domaine de [[Mlle de Muns]]. Kirsten connaît les accès réservés au personnel et les fait entrer dans les cuisines, où les domestiques et les mercenaires profitent des restes de la réception. La fête est interrompue par l’annonce d’un intrus dans les appartements. Kirsten intervient ; Nathalia la suit et découvre un homme masqué qui tente de tuer [[Wilfried Herman]]. Lorsque l’agresseur prend le dessus sur Kirsten, Nathalia le frappe avec un vase. Kirsten l’achève avec sa dague. Wilfried est vivant, mais se retrouve exposé devant Nathalia dans une situation particulièrement embarrassante.
 
 ## Fonction narrative
 - Nathalia découvre un espace social extérieur à son travail domestique et se rapproche de Kirsten.
@@ -23,6 +23,7 @@ Kirsten entraîne Nathalia au Carré des artistes, où celle-ci découvre un mil
 - [[Mlle de Muns]]
 - [[Maison Herman]]
 - [[Nouvelle-Wellonie]]
+- [[Carré des artistes]]
 
 ## Continuité et questions
 - Le texte distingue l’entrée officielle du manoir et l’accès discret aux cuisines par les dépendances ; cette géographie peut être utile pour les scènes ultérieures.
