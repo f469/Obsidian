@@ -10,7 +10,7 @@ knowledge_base: [[Mirra/Accueil]]
 Roman de **Gaslamp Fantasy**. Le dépôt source contient les manuscrits P1, P2 et P3 ; le dépôt Obsidian sert de base de connaissance structurée autour des chapitres, personnages, lieux, institutions et motifs.
 
 ## Noyau du projet
-- [[Gaslamp Fantasy]] : cadre esthétique et historique.
+- [[Mirra/Univers/Genre]] : cadre esthétique et historique.
 - [[Alchimie et anciennes sociétés]] : savoir ancien, occultisme, effacement politique et légendes.
 - [[Le livre alchimique]] : objet de désir et de conflit.
 - [[Munberger]] et [[Wellonie]] : espaces politiques, sociaux et économiques.
@@ -21,4 +21,4 @@ Les fiches distinguent ce qui est présent dans les manuscrits de ce qui provien
 
 ## Liens externes
 - Manuscrits : https://github.com/f469/Mirra
-- Base Obsidian : https://github.com/f469/Obsidian/tree/obsidian-mirra-knowledge-base
+- Base Obsidian : https://github.com/f469/Obsidian/tree/master
