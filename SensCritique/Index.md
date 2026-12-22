@@ -9,6 +9,7 @@ Trois listes partagées servent ici de cartographie partielle des lectures et é
 - [[0_o — Philosophie, sciences et essais]] — 29 livres dans la version SensCritique retrouvée.
 - [[Littérature — liste personnelle]] — liste annoncée à 77 livres dans la page consultable ; l'inventaire ci-dessous est partiel.
 - [[Albums — liste personnelle]] — liste annoncée à 50 albums dans l'aperçu du profil ; l'inventaire des titres n'est que partiellement récupérable.
+- [[Autres univers — listes repérées]] — aperçus des listes de séries, films et jeux vidéo.
 
 ## Cartographie transversale
 - [[Idées — pouvoir, société et idéologie]]
