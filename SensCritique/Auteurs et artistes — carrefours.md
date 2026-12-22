@@ -17,6 +17,9 @@ Ce répertoire n'est pas un palmarès. Il rassemble des personnes et groupes don
 
 ## Littérature
 - [[Boris Vian]] : invention formelle, humour noir, absurde, jazz et modernité.
+- [[Albert Camus]] : absurdité, révolte, monde sensible et responsabilité politique.
+- [[Richard Yates]] : réalisme psychologique, solitude et désillusions de la classe moyenne américaine.
+- [[J. R. R. Tolkien]] : philologie, langues construites et cohérence des mondes secondaires.
 - [[H. P. Lovecraft]] : fiction étrange, horreur cosmique et limites de la connaissance ; sa pensée raciste doit faire partie de toute lecture critique.
 - [[Albert Camus]] : absurdité, révolte et expérience du monde.
 - [[Mary Shelley]] : création, technique et responsabilité.
@@ -35,6 +38,8 @@ Ce répertoire n'est pas un palmarès. Il rassemble des personnes et groupes don
 
 ## Passages possibles
 - Vian relie littérature, jazz et expérimentation ; ses inventions techniques sont aussi des procédés poétiques.
+- Camus et Yates permettent de comparer deux écritures de la désillusion : réflexion morale et historique chez Camus, observation psychologique et sociale chez Yates.
+- Tolkien permet d'aborder la cohérence d'un monde comme interaction entre langues, histoire, récits et géographie.
 - Lordon relie Marx et Spinoza, mais leurs cadres théoriques ne se confondent pas.
 - Lovecraft et Shelley relient imaginaire, science et inquiétude moderne, selon des conceptions de l'humain très différentes.
 - Liu Cixin ouvre un passage entre littérature, physique, technique, histoire et philosophie politique.
