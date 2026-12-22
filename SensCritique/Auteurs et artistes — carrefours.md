@@ -3,13 +3,13 @@ type: index
 ---
 # Auteurs et artistes — carrefours
 
-Quelques nœuds qui permettent de passer d'une œuvre à une autre et d'un domaine à l'autre.
+Ce répertoire n'est pas un palmarès. Il rassemble des personnes et groupes dont les œuvres peuvent servir de points de passage entre des domaines, des formes et des problèmes.
 
 ## Philosophie, politique et sciences humaines
-- [[Baruch Spinoza]] : affects, nécessité, liberté ; lien entre [[Éthique]], Lordon et Deleuze.
-- [[Karl Marx]] : capital, travail et structures sociales.
-- [[Frédéric Lordon]] : Marx, Spinoza, désir et affects.
-- [[Pierre Bourdieu]] : classes, goûts et reproduction symbolique.
+- [[Baruch Spinoza]] : substance, nécessité, affects, puissance d'agir et liberté.
+- [[Karl Marx]] : capital, travail, rapports sociaux, idéologie et histoire.
+- [[Frédéric Lordon]] : réélaboration de Spinoza et de Marx autour des affects et des institutions.
+- [[Pierre Bourdieu]] : classes, goûts, distinction et reproduction symbolique.
 - [[Jean Baudrillard]] et [[Guy Debord]] : signes, spectacle et société de consommation.
 - [[Gilles Deleuze]] et [[Félix Guattari]] : création conceptuelle, désir et critique des structures.
 - [[Carl Gustav Jung]] : inconscient, symboles et synchronicité.
@@ -17,7 +17,7 @@ Quelques nœuds qui permettent de passer d'une œuvre à une autre et d'un domai
 
 ## Littérature
 - [[Boris Vian]] : invention formelle, humour noir, absurde, jazz et modernité.
-- [[H. P. Lovecraft]] : horreur cosmique et limites de la connaissance.
+- [[H. P. Lovecraft]] : fiction étrange, horreur cosmique et limites de la connaissance ; sa pensée raciste doit faire partie de toute lecture critique.
 - [[Albert Camus]] : absurdité, révolte et expérience du monde.
 - [[Mary Shelley]] : création, technique et responsabilité.
 - [[Franz Kafka]] : institutions opaques, aliénation et étrangeté.
@@ -25,14 +25,22 @@ Quelques nœuds qui permettent de passer d'une œuvre à une autre et d'un domai
 - [[Liu Cixin]] : hard science-fiction, macrostructures, temps profond et rapports entre science, civilisation et pouvoir.
 
 ## Musique
-- [[Charles Mingus]] et [[John Coltrane]] : jazz moderne, intensité, architecture collective et spiritualité.
-- [[King Crimson]] : forme progressive, atmosphère et expérimentation.
+- [[Charles Mingus]] : composition collective, blues, gospel, improvisation et tensions expressives.
+- [[John Coltrane]] : jazz modal, transformation stylistique et recherche spirituelle.
+- [[Duke Ellington]] : orchestration, écriture pour les personnalités instrumentales et histoire du jazz.
+- [[Max Roach]] : batterie moderne, bebop et composition.
+- [[King Crimson]] : architecture progressive, métriques et expérimentation sonore.
 - [[Brian Eno]], [[Biosphere]], [[Deathprod]], [[Ben Frost]] et [[Boards of Canada]] : paysages sonores, ambient et textures.
+- [[Wu-Tang Clan]], [[Dälek]], [[La Canaille]], [[Le Rat Luciano]] et [[billy woods]] : rap, écriture, flow et imaginaires sombres.
 
 ## Passages possibles
-- Vian relie littérature, jazz et expérimentation.
-- Lordon relie Marx et Spinoza.
-- Lovecraft et Shelley relient imaginaire, science et inquiétude moderne.
-- Liu Cixin ouvre un passage entre littérature, physique, technique, histoire et philosophie politique : l'échelle cosmique de ses récits permet d'interroger les choix collectifs, les institutions et la survie des civilisations.
-- Boulez relie pensée théorique et organisation sonore.
-- Les concepts de pouvoir et d'aliénation peuvent se lire à la fois dans les essais et dans [[Projet Mirra]].
+- Vian relie littérature, jazz et expérimentation ; ses inventions techniques sont aussi des procédés poétiques.
+- Lordon relie Marx et Spinoza, mais leurs cadres théoriques ne se confondent pas.
+- Lovecraft et Shelley relient imaginaire, science et inquiétude moderne, selon des conceptions de l'humain très différentes.
+- Liu Cixin ouvre un passage entre littérature, physique, technique, histoire et philosophie politique.
+- Mingus, Ellington et Roach permettent d'étudier plusieurs formes d'organisation du collectif musical.
+- Coltrane relie travail formel, improvisation et quête spirituelle.
+- King Crimson offre un terrain pour penser la cohérence par les contrastes, les motifs et les ruptures.
+
+## Règle de lecture
+Les rapprochements proposés sont des hypothèses de navigation. Ils ne signifient ni influence directe ni équivalence doctrinale. Les fiches individuelles documentent les faits et proposent des questions à partir des sources.
