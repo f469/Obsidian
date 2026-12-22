@@ -34,5 +34,5 @@ Coltrane présente l'œuvre comme une offrande de gratitude et une recherche spi
 - [[Idées — forme, rythme et atmosphère]]
 
 ## Sources
-- Impulse! Records, catalogue officiel : https://www.impulserecords.com/our-story/
-- Blue Note Store, notice de l'album et structure de la suite : https://shop.bluenote.com/collections/bluenotefirst/products/a-love-supreme-1lp
+- Library of Congress, Lewis Porter, « A Love Supreme — John Coltrane », National Recording Registry : https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Coltrane.pdf
+- Tony Whyton, *Beyond A Love Supreme: John Coltrane and the Legacy of an Album*, Oxford University Press, 2013 : https://academic.oup.com/book/4497
