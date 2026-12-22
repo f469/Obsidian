@@ -3,15 +3,15 @@ type: index
 ---
 # SensCritique — bibliothèque personnelle
 
-Trois listes partagées servent ici de cartographie partielle des lectures et écoutes. Les notes ne cherchent pas à transformer des goûts en identité fixe : elles rendent visibles des voisinages, des tensions et des pistes de circulation entre domaines.
+Les listes sont des traces de parcours culturels, pas une mesure de valeur ni un portrait figé. Elles servent de points d'entrée vers des œuvres, puis vers des concepts et des questions qui peuvent circuler entre disciplines.
 
 ## Listes sources
-- [[0_o — Philosophie, sciences et essais]] — 29 livres dans la version SensCritique retrouvée.
-- [[Littérature — liste personnelle]] — liste annoncée à 77 livres dans la page consultable ; l'inventaire ci-dessous est partiel.
-- [[Albums — liste personnelle]] — liste annoncée à 50 albums dans l'aperçu du profil ; l'inventaire des titres n'est que partiellement récupérable.
+- [[0_o — Philosophie, sciences et essais]] — 29 livres relevés dans la version consultée.
+- [[Littérature — liste personnelle]] — liste annoncée à 77 livres ; relevé enrichi avec les pages transmises par l'utilisateur. Les nombres sont les notes affichées par SensCritique, pas des notes personnelles.
+- [[Albums — liste personnelle]] — liste annoncée à 50 albums dans l'aperçu du profil ; inventaire encore partiel.
 - [[Autres univers — listes repérées]] — aperçus des listes de séries, films et jeux vidéo.
 
-## Cartographie transversale
+## Constellations
 - [[Idées — pouvoir, société et idéologie]]
 - [[Idées — sujet, conscience et désir]]
 - [[Idées — modernité, technique et systèmes]]
@@ -19,10 +19,15 @@ Trois listes partagées servent ici de cartographie partielle des lectures et é
 - [[Idées — forme, rythme et atmosphère]]
 - [[Auteurs et artistes — carrefours]]
 
-## Mode d'emploi
-Les liens entre œuvres et idées sont des propositions de navigation, pas des équivalences doctrinales. Une œuvre peut relever de plusieurs constellations. Les notes indiquent séparément :
-- **Entrée de liste** : titre retrouvé dans une liste SensCritique.
-- **Mention conversationnelle** : auteur ou œuvre évoqué dans nos échanges, sans certitude d'appartenance à la liste.
-- **Connexion interprétative** : lien de lecture proposé pour faire circuler les idées.
+## Passages vers les pratiques
+- Littérature, fantastique et construction du monde : [[Projet Mirra]].
+- Systèmes, technique et abstraction : [[La Clé du Village]], [[Émulateur CHIP-8]], [[Framework PHP]].
+- Forme, rythme et atmosphère : [[Projets/Carte des concepts transversaux]].
 
-Les listes peuvent évoluer ; les nombres et relevés correspondent aux pages consultées ou aux informations mémorisées à la date de cette mise à jour.
+## Statut des informations
+- **Entrée de liste** : titre effectivement transmis ou retrouvé dans une liste.
+- **Mention conversationnelle** : auteur, œuvre ou esthétique évoqué dans nos échanges, sans certitude d'appartenance à une liste.
+- **Connexion interprétative** : rapprochement proposé pour ouvrir une piste de lecture.
+- **Question ouverte** : problème qui peut être repris, déplacé ou reformulé.
+
+Les liens sont des propositions de navigation, pas des équivalences doctrinales. Une œuvre peut appartenir à plusieurs constellations et une connexion peut être contestée ou abandonnée.
