@@ -17,7 +17,6 @@ La page consultée annonce 77 livres. Le site ne m'a exposé qu'une partie de la
 | [[Pride and Prejudice]] | [[Jane Austen]] | 8.3 |
 | [[Frankenstein]] | [[Mary Shelley]] | 7.6 |
 | [[Le Rouge et le Noir]] | [[Stendhal]] | 7.2 |
-| [[Les Trois Mousquetaires]] | [[Alexandre Dumas]] | 7.8 |
 | [[Madame Bovary]] | [[Gustave Flaubert]] | 7.1 |
 | [[Nouvelles histoires extraordinaires]] | [[Edgar Allan Poe]] | 8.0 |
 | [[Les Fleurs du mal]] | [[Charles Baudelaire]] | 8.2 |
