@@ -36,7 +36,7 @@ Aperçu : 20 jeux.
 - [[MediEvil]]
 - [[Fallout 2]]
 
-Passerelles : exploration, level design, esthétique et systèmes de jeu. Voir [[La Clé du Village]] et [[Projets/Carte des concepts transversaux]].
+Passerelles : exploration, level design, esthétique et systèmes de jeu. Voir [[La Clé du Village]] et [[Projets/Concepts/Carte des concepts transversaux]].
 
 ## À compléter
 Les URL précises des listes et leurs inventaires complets ne sont pas encore documentés ici. Cette note conserve une trace minimale des univers repérés sans inventer des entrées supplémentaires.
