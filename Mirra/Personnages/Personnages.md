@@ -7,23 +7,23 @@ project: Mirra
 Index des personnages attestés ou mentionnés dans les matériaux disponibles. Les fiches individuelles distinguent les faits de manuscrit, les informations issues des discussions et les hypothèses d'analyse.
 
 ## Personnages principaux
-- [[Personnages/Wilfried Herman]] — fil bourgeois, industriel et politique.
-- [[Personnages/Nathalia]] — ancrage quotidien, hospitalité et improvisation.
-- [[Personnages/Alphonzo]] — enquête, ruines, attachement à Mirra et conséquences des événements de P2.
-- [[Personnages/Rick]] — enquête, réseaux clandestins et motivations ambiguës.
-- [[Personnages/Mirra]] — personnage absent du présent de certaines scènes, mais moteur de recherches et de récits.
+- [[Wilfried Herman]] — fil bourgeois, industriel et politique.
+- [[Nathalia]] — ancrage quotidien, hospitalité et improvisation.
+- [[Alphonzo]] — enquête, ruines, attachement à Mirra et conséquences des événements de P2.
+- [[Rick]] — enquête, réseaux clandestins et motivations ambiguës.
+- [[Mirra]] — personnage absent du présent de certaines scènes, mais moteur de recherches et de récits.
 
 ## Personnages secondaires
-- [[Personnages/Harold]]
-- [[Personnages/Rodolphe]]
-- [[Personnages/Max]]
-- [[Personnages/Kirsten]]
-- [[Personnages/Mlle de Muns]]
-- [[Personnages/Olaf]]
-- [[Personnages/Ronnie]]
-- [[Personnages/Colonel Wimmer]]
-- [[Personnages/Abel]]
-- [[Personnages/Inspecteur général Vermers]]
+- [[Harold]]
+- [[Rodolphe]]
+- [[Max]]
+- [[Kirsten]]
+- [[Mlle de Muns]]
+- [[Olaf]]
+- [[Ronnie]]
+- [[Colonel Wimmer]]
+- [[Abel]]
+- [[Inspecteur général Vermers]]
 
 ## Relations et fils narratifs
 - Alphonzo ↔ Rick : circulation d'informations, coopération et dépendance.
