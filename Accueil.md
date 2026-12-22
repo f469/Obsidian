@@ -1,11 +1,19 @@
 ---
 type: home
 ---
-# Accueil — base de connaissance
+# Accueil — cartographie personnelle
 
-Cette base rassemble les projets créatifs, les explorations techniques, les lectures et les écoutes. Elle sert à rendre les relations visibles, sans imposer une hiérarchie définitive entre les domaines.
+Cette base est une **carte de travail du paysage intellectuel et créatif** : elle relie les traces de lectures, d'écoutes, de projets, de questions et d'apprentissages afin de rendre possibles de nouveaux rapprochements.
 
-## Projets
+Elle n'est ni un portrait définitif, ni une encyclopédie exhaustive, ni un programme à accomplir. Elle doit rester ouverte, révisable et capable de faire apparaître des chemins inattendus.
+
+## Entrer dans la carte
+- [[Cartographie/Carte générale]] — les grands territoires et leurs passages.
+- [[Cartographie/Questions ouvertes]] — les questions qui traversent plusieurs domaines.
+- [[Cartographie/Atelier d'insights]] — espace pour formuler et éprouver des rapprochements.
+- [[Cartographie/Mode d'emploi de la carte]] — conventions et statut des liens.
+
+## Projets et pratiques
 - [[Projets/Projets et explorations]]
 - [[Projets/Projet Mirra]]
 - [[Projets/La Clé du Village]]
@@ -19,7 +27,7 @@ Cette base rassemble les projets créatifs, les explorations techniques, les lec
 - [[SensCritique/Albums — liste personnelle]]
 - [[SensCritique/Auteurs et artistes — carrefours]]
 
-## Cartes de connexions
+## Quelques constellations
 - [[SensCritique/Idées — pouvoir, société et idéologie]]
 - [[SensCritique/Idées — sujet, conscience et désir]]
 - [[SensCritique/Idées — modernité, technique et systèmes]]
@@ -27,5 +35,5 @@ Cette base rassemble les projets créatifs, les explorations techniques, les lec
 - [[SensCritique/Idées — forme, rythme et atmosphère]]
 - [[Projets/Carte des concepts transversaux]]
 
-## Principe
-Les notes distinguent les données observées, les souvenirs de conversations et les rapprochements interprétatifs. Les liens sont des invitations à circuler entre idées, œuvres et pratiques — pas des cases qui enferment les projets.
+## Principe de lecture
+Les liens sont des invitations à circuler, pas des cases qui enferment. Les faits issus des sources, les propos de l'utilisateur et les hypothèses interprétatives doivent rester distingués. Une connexion peut être féconde sans être vraie au sens fort : elle mérite alors d'être explorée, pas présentée comme une conclusion.
