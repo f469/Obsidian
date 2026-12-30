@@ -11,10 +11,17 @@
             "id": "08de1274bed41cad",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1871-commune-de-paris.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "Nouvel onglet"
+              "title": "1871-commune-de-paris"
             }
           }
         ]
@@ -95,6 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "1871-commune-de-paris.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "1871-commune-de-paris.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "1871-commune-de-paris.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,34 +191,34 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "682aefb9a6d08c4b",
+  "active": "08de1274bed41cad",
   "lastOpenFiles": [
+    "1871-1918-empire-allemand.md",
+    "1871-commune-de-paris.md",
+    "1870-1940-troisieme-republique.md",
+    "1852-1870-second-empire.md",
+    "1848-1852-deuxieme-republique.md",
+    "1918-1919-revolution-allemande-et-republique-provisoire.md",
+    "1919-1933-republique-de-weimar.md",
+    "1933-1945-dictature-nazie.md",
+    "1946-1958-quatrieme-republique.md",
+    "depuis-1990-allemagne-reunifiee.md",
+    "1949-1990-republique-federale-dallemagne-rfa.md",
+    "1949-1990-republique-democratique-allemande-rda.md",
+    "1945-1949-occupation-alliee-de-lallemagne.md",
+    "1944-1946-gouvernement-provisoire-de-la-republique-francaise.md",
+    "1940-1944-regime-de-vichy.md",
+    "1830-1848-monarchie-de-juillet.md",
+    "1814-1815-1830-restauration.md",
+    "1804-1814-1815-premier-empire.md",
+    "1799-1804-consulat.md",
+    "1795-1799-directoire.md",
+    "1792-1795-premiere-republique-convention.md",
+    "1789-1792-revolution-et-monarchie-constitutionnelle.md",
+    "1992-traite-de-maastricht.md",
     "graphe.md",
     "documents-comptables.md",
     "amortissement.md",
-    "accidents.md",
-    "1992-traite-de-maastricht.md",
-    "1975.md",
-    "1871.md",
-    "622-hegire-hijra-emigration-exil-rupture.md",
-    "17-janvier-1975-promulgation-de-la-loi-veil.md",
-    "courants-en-psychologie.md",
-    "indices-statistiques-bases.md",
-    "l-empire-arabo-musulman-632-1258.md",
-    "comptabilite-en-partie-double.md",
-    "entree-dans-l-ue.md",
-    "main.md",
-    "theorie-de-la-demande-controverses.md",
-    "theorie-de-la-demande-bases.md",
-    "substance.md",
-    "substance-descartes-spinoza.md",
-    "sources-du-droit.md",
-    "secret-statistique.md",
-    "rapprochement-bancaire.md",
-    "principes-de-la-thermodynamique.md",
-    "pourcentages.md",
-    "personnalite-juridique.md",
-    "organisation-administrative-france.md",
     "Anki",
     "Mirra"
   ]
