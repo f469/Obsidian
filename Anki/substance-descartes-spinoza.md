@@ -7,14 +7,3 @@ Chez **René Descartes**, la substance est définie comme une réalité qui n’
 **Baruch Spinoza** radicalise et transforme cette conception dans l’*Éthique* (I, définitions 3 à 5). Il définit la substance comme « ce qui est en soi et est conçu par soi ». À partir de cette définition, il démontre qu’il ne peut exister qu’une seule substance : Dieu, ou la Nature (*Deus sive Natura*). Infinie et absolument nécessaire, elle possède une infinité d’attributs, dont l’homme connaît principalement la pensée et l’étendue. Les êtres particuliers ne sont pas des substances indépendantes, mais des modes, c’est-à-dire des affections de cette substance unique.
 
 L’opposition est donc fondamentale : là où Descartes distingue plusieurs substances créées sous la dépendance de Dieu, Spinoza affirme l’unicité de la substance et l’inscription de toute réalité en elle. Le dualisme cartésien cède ainsi la place à un monisme ontologique, dans lequel Dieu n’est plus extérieur au monde : il en est la réalité immanente.
-
----
-
-### Sources primaires et complémentaires
-
-- [Descartes, Principes de la philosophie, I, §§ 51-56](https://fr.wikisource.org/wiki/Principes_de_la_philosophie/Premi%C3%A8re_partie) — définition de la substance, distinction entre pensée et étendue.
-- [Spinoza, Éthique, première partie](https://fr.wikisource.org/wiki/%C3%89thique_(Spinoza)/Premi%C3%A8re_partie) — définitions de la substance, des attributs et des modes ; démonstration de son unicité.
-- [Wikipédia — Substance (philosophie)](https://fr.wikipedia.org/wiki/Substance_(philosophie)) — aperçu historique et conceptuel.
-- [OpenEdition — texte universitaire fourni](https://books.openedition.org/pup/63320?lang=fr) — la page n'a pas pu être consultée directement lors de cette recherche ; je ne lui attribue donc aucune thèse particulière.
-
-**Précision philosophique :** le désaccord entre les deux auteurs ne porte pas seulement sur le nombre de substances. Il concerne aussi le sens même de l'indépendance ontologique : chez Descartes, les substances créées possèdent une autonomie relative ; chez Spinoza, seule la substance absolument infinie est véritablement indépendante.
