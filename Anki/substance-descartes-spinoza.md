@@ -8,6 +8,6 @@ Chez **René Descartes**, la substance est définie comme une réalité qui n’
 
 L’opposition est donc fondamentale : là où Descartes distingue plusieurs substances créées sous la dépendance de Dieu, Spinoza affirme l’unicité de la substance et l’inscription de toute réalité en elle. Le dualisme cartésien cède ainsi la place à un monisme ontologique, dans lequel Dieu n’est plus extérieur au monde : il en est la réalité immanente.
 
-[← Descartes](./descartes.md)
+[← Descartes](Descartes.md)
 
-[→ Spinoza](./spinoza.md)
+[→ Spinoza](Spinoza.md)
