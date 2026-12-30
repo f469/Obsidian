@@ -1,3 +1,0 @@
-# Graphe
-
-Un graphe est un couple G = (S, A) (deux ensembles) S : sommets, A : arêtes. Si une arête et un sommet se touchent : il y a incidence. - Deux sommets avec une arête en commun sont dits voisins ou adjacents. Sinon indépendants - Deux arêtes avec un sommet en commun sont dits voisines ou adjacentes ou incidentes. Sinon indépendantes Ordre : nombre de sommets, degré d’un sommet → nombre de voisins Orienté : les arêtes sont appelées arcs et ont une orientation. Pondéré (valué) : les arêtes sont associées à un poids Simple : ne contient ni boucles (sommet relié à lui-même) ni multi-arêtes (plusieurs arêtes entre deux sommets).

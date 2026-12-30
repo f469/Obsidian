@@ -1,3 +1,0 @@
-# Documents comptables
-
-Journal, grand livre, balance - livre journal → enregistrement dans l’ordre chronologique de toutes les opérations affectant le patrimoine de l’entreprise - grand livre → reprend le livre journal, le ventile selon l’ordre des comptes - balance des comptes → établie à partir du grand livre, liste tous les comptes et leurs mouvements Documents de synthèse - bilan → comptes 1 à 5, image du patrimoine, actif/passif → ordonné du plus immobilisé au plus circulant - compte de résultat → comptes 6 et 7, retrace la création et la destruction de richesses, résultat = produits (7) – charges (6) → ordonné selon exploitation > financier > exceptionnel
