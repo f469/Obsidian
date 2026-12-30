@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "substance-descartes-spinoza.md",
+                "file": "Descartes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "substance-descartes-spinoza"
+              "title": "Descartes"
             }
           }
         ],
@@ -120,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "substance-descartes-spinoza.md",
+                "file": "Descartes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "substance-descartes-spinoza.md",
+                "file": "Descartes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "substance-descartes-spinoza.md",
+                "file": "Descartes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,7 +211,10 @@
   },
   "active": "5c5ae914325bf63b",
   "lastOpenFiles": [
+    "Henri-iv.md",
     "Spinoza.md",
+    "Descartes.md",
+    "1596.md",
     "substance-descartes-spinoza.md",
     "Descartes.md",
     "Sans titre.md",
@@ -234,9 +237,6 @@
     "1949-1990-republique-federale-dallemagne-rfa.md",
     "1949-1990-republique-democratique-allemande-rda.md",
     "1946-1958-quatrieme-republique.md",
-    "depuis-1990-allemagne-reunifiee.md",
-    "1944-1946-gouvernement-provisoire-de-la-republique-francaise.md",
-    "1789-1792-revolution-et-monarchie-constitutionnelle.md",
     "Anki",
     "Mirra"
   ]
