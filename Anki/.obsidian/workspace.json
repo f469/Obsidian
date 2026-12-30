@@ -11,17 +11,10 @@
             "id": "08de1274bed41cad",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "main.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "main"
+              "title": "Nouvel onglet"
             }
           }
         ]
@@ -190,10 +183,11 @@
   },
   "active": "682aefb9a6d08c4b",
   "lastOpenFiles": [
+    "Anki.md",
+    "main.md",
     "Anki",
     "Mirra",
     "main.md",
-    "Anki.md",
     "Bienvenue.md"
   ]
 }
