@@ -7,3 +7,7 @@ Chez **René Descartes**, la substance est définie comme une réalité qui n’
 **Baruch Spinoza** radicalise et transforme cette conception dans l’*Éthique* (I, définitions 3 à 5). Il définit la substance comme « ce qui est en soi et est conçu par soi ». À partir de cette définition, il démontre qu’il ne peut exister qu’une seule substance : Dieu, ou la Nature (*Deus sive Natura*). Infinie et absolument nécessaire, elle possède une infinité d’attributs, dont l’homme connaît principalement la pensée et l’étendue. Les êtres particuliers ne sont pas des substances indépendantes, mais des modes, c’est-à-dire des affections de cette substance unique.
 
 L’opposition est donc fondamentale : là où Descartes distingue plusieurs substances créées sous la dépendance de Dieu, Spinoza affirme l’unicité de la substance et l’inscription de toute réalité en elle. Le dualisme cartésien cède ainsi la place à un monisme ontologique, dans lequel Dieu n’est plus extérieur au monde : il en est la réalité immanente.
+
+[← Descartes](./descartes.md)
+
+[→ Spinoza](./spinoza.md)
